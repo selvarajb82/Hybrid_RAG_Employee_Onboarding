@@ -1,0 +1,395 @@
+# Company Team Directory
+
+## Executive Leadership
+
+**CEO - David Martinez**
+- Email: david.martinez@company.com
+- Phone: ext. 1000
+- Reports to: Board of Directors
+- Location: New York Office
+- Bio: Founded company in 2018. Previously VP at TechCorp. Stanford MBA.
+
+**CFO - Jennifer Lee**
+- Email: jennifer.lee@company.com  
+- Phone: ext. 1001
+- Reports to: CEO
+- Location: New York Office
+- Bio: 15 years finance experience. Former CFO at FinTech Inc. CPA certified.
+
+**CTO - Robert Chen**
+- Email: robert.chen@company.com
+- Phone: ext. 1002
+- Reports to: CEO
+- Location: San Francisco Office
+- Bio: Tech veteran with 20 years experience. MIT Computer Science. Former Engineering VP at BigTech.
+
+**VP of Product - Amanda Foster**
+- Email: amanda.foster@company.com
+- Phone: ext. 1003
+- Reports to: CEO
+- Location: San Francisco Office  
+- Bio: Product leader with 12 years experience. Stanford CS. Previously at Google.
+
+**VP of Sales - Michael Thompson**
+- Email: michael.thompson@company.com
+- Phone: ext. 1004
+- Reports to: CEO
+- Location: New York Office
+- Bio: Sales executive with proven track record. Wharton MBA. Built sales teams from 0 to 100+.
+
+**VP of HR - Susan Williams**
+- Email: susan.williams@company.com
+- Phone: ext. 1005
+- Reports to: CEO
+- Location: New York Office
+- Bio: HR professional with 18 years experience. SHRM-SCP certified. Champion of employee experience.
+
+## Engineering Team
+
+### Engineering Leadership
+
+**CTO - Robert Chen**
+- Manages: All Engineering Managers
+- Team Size: 85 engineers
+- Tech Stack: React, Node.js, Python, AWS
+
+**Senior Engineering Manager - James Wilson**
+- Email: james.wilson@company.com
+- Phone: ext. 2000
+- Reports to: CTO
+- Manages: DevOps Team, Platform Team
+- Location: San Francisco Office
+- Specialties: Cloud Infrastructure, CI/CD, Kubernetes
+
+**Engineering Manager - Sarah Park**
+- Email: sarah.park@company.com
+- Phone: ext. 2001
+- Reports to: CTO
+- Manages: Frontend Team (12 engineers)
+- Location: San Francisco Office  
+- Specialties: React, TypeScript, UI/UX Engineering
+
+**Engineering Manager - Carlos Rodriguez**
+- Email: carlos.rodriguez@company.com
+- Phone: ext. 2002
+- Reports to: CTO
+- Manages: Backend Team (15 engineers)
+- Location: Remote (Austin, TX)
+- Specialties: Node.js, Python, Microservices, APIs
+
+**Engineering Manager - Lisa Zhang**
+- Email: lisa.zhang@company.com
+- Phone: ext. 2003
+- Reports to: CTO
+- Manages: Mobile Team (8 engineers)
+- Location: San Francisco Office
+- Specialties: iOS, Android, React Native
+
+### Frontend Team
+
+Team Lead: **Alex Kim** (alex.kim@company.com)
+- Senior Frontend Engineer
+- Specialties: React, TypeScript, Performance Optimization
+- Mentor for: Junior frontend engineers
+
+Engineers:
+- Maya Patel - Senior Engineer (maya.patel@company.com)
+- John Davis - Senior Engineer (john.davis@company.com)
+- Emma Wilson - Mid-level Engineer (emma.wilson@company.com)
+- Ryan Martinez - Mid-level Engineer (ryan.martinez@company.com)
+- Sophie Chen - Mid-level Engineer (sophie.chen@company.com)
+- Kevin Lee - Junior Engineer (kevin.lee@company.com)
+- Rachel Green - Junior Engineer (rachel.green@company.com)
+- Tom Harris - Junior Engineer (tom.harris@company.com)
+
+### Backend Team
+
+Team Lead: **Priya Sharma** (priya.sharma@company.com)
+- Staff Backend Engineer
+- Specialties: Python, Microservices, Database Design
+- Architect for: Core platform services
+
+Engineers:
+- David Brown - Senior Engineer (david.brown@company.com)
+- Michelle Torres - Senior Engineer (michelle.torres@company.com)
+- Andrew Kim - Senior Engineer (andrew.kim@company.com)
+- Jessica Wang - Mid-level Engineer (jessica.wang@company.com)
+- Marcus Johnson - Mid-level Engineer (marcus.johnson@company.com)
+- Olivia Martinez - Mid-level Engineer (olivia.martinez@company.com)
+- Ethan Lee - Mid-level Engineer (ethan.lee@company.com)
+- Sophia Nguyen - Junior Engineer (sophia.nguyen@company.com)
+
+### DevOps Team
+
+Team Lead: **Nathan Garcia** (nathan.garcia@company.com)
+- Senior DevOps Engineer
+- Specialties: Kubernetes, AWS, Terraform
+- Manages: Infrastructure and deployment pipelines
+
+Engineers:
+- Isabella Rodriguez - Senior Engineer (isabella.rodriguez@company.com)
+- William Chen - Mid-level Engineer (william.chen@company.com)
+- Ava Thompson - Mid-level Engineer (ava.thompson@company.com)
+- Noah Williams - Junior Engineer (noah.williams@company.com)
+
+### Mobile Team
+
+Team Lead: **Zoe Anderson** (zoe.anderson@company.com)
+- Senior Mobile Engineer
+- Specialties: iOS, Swift, App Architecture
+
+Engineers:
+- Chris Martinez - Senior Engineer - iOS (chris.martinez@company.com)
+- Hannah Lee - Senior Engineer - Android (hannah.lee@company.com)
+- Tyler Johnson - Mid-level Engineer - iOS (tyler.johnson@company.com)
+- Mia Garcia - Mid-level Engineer - Android (mia.garcia@company.com)
+- Lucas Brown - Junior Engineer - React Native (lucas.brown@company.com)
+
+### QA Team
+
+QA Lead: **Diana Foster** (diana.foster@company.com)
+- Reports to: CTO
+- Team Size: 6 engineers
+- Specialties: Test Automation, Quality Processes
+
+Engineers:
+- Brian Wilson - Senior QA Engineer (brian.wilson@company.com)
+- Crystal Lee - Mid-level QA Engineer (crystal.lee@company.com)
+- Jordan Smith - Mid-level QA Engineer (jordan.smith@company.com)
+- Taylor Davis - Junior QA Engineer (taylor.davis@company.com)
+- Morgan Chen - Junior QA Engineer (morgan.chen@company.com)
+
+### Security Team
+
+Security Lead: **Lisa Park**
+- Email: lisa.park@company.com
+- Phone: ext. 4001
+- Reports to: CTO
+- Team Size: 4 engineers
+- Specialties: Application Security, Infrastructure Security
+
+Engineers:
+- Alex Turner - Senior Security Engineer (alex.turner@company.com)
+- Sam Rodriguez - Security Engineer (sam.rodriguez@company.com)
+- Jamie Kim - Security Engineer (jamie.kim@company.com)
+
+## Product Team
+
+**VP of Product - Amanda Foster**
+- Manages: All Product Managers
+- Team Size: 12 PMs
+
+**Senior Product Manager - Eric Thompson**
+- Email: eric.thompson@company.com
+- Reports to: VP of Product
+- Focus: Core Platform
+- Works with: Backend Team, Frontend Team
+
+**Product Manager - Rachel Martinez**
+- Email: rachel.martinez@company.com
+- Reports to: VP of Product  
+- Focus: Mobile Apps
+- Works with: Mobile Team
+
+**Product Manager - Kevin Zhang**
+- Email: kevin.zhang@company.com
+- Reports to: VP of Product
+- Focus: Analytics & Insights
+- Works with: Data Team
+
+**Product Manager - Laura Johnson**
+- Email: laura.johnson@company.com
+- Reports to: VP of Product
+- Focus: Enterprise Features
+- Works with: Backend Team, Sales Team
+
+## Design Team
+
+**Head of Design - Mark Anderson**
+- Email: mark.anderson@company.com
+- Phone: ext. 3000
+- Reports to: VP of Product
+- Team Size: 8 designers
+
+**Senior Product Designer - Chloe Martinez**
+- Email: chloe.martinez@company.com
+- Focus: Web Platform
+- Tools: Figma, Adobe Suite
+
+**Product Designer - Daniel Kim**
+- Email: daniel.kim@company.com
+- Focus: Mobile Apps
+- Tools: Figma, Sketch
+
+**Product Designer - Grace Lee**
+- Email: grace.lee@company.com
+- Focus: Marketing & Brand
+- Tools: Figma, Adobe Suite
+
+**UX Researcher - Oliver Chen**
+- Email: oliver.chen@company.com
+- Focus: User Research, Testing
+- Tools: UserTesting, Maze
+
+## Data Team
+
+**Head of Data - Dr. Samantha Rivera**
+- Email: samantha.rivera@company.com
+- Phone: ext. 5000
+- Reports to: CTO
+- Team Size: 10 engineers/analysts
+
+**Senior Data Engineer - Victor Patel**
+- Email: victor.patel@company.com
+- Focus: Data Infrastructure
+- Tools: Python, Airflow, Snowflake
+
+**Data Scientist - Emily Nguyen**
+- Email: emily.nguyen@company.com
+- Focus: ML Models, Predictions
+- Tools: Python, TensorFlow, scikit-learn
+
+**Data Analyst - Jason Wong**
+- Email: jason.wong@company.com
+- Focus: Business Analytics
+- Tools: SQL, Tableau, Python
+
+## Sales Team
+
+**VP of Sales - Michael Thompson**
+- Manages: Enterprise Sales, SMB Sales
+- Team Size: 25 reps
+
+**Enterprise Sales Manager - Patricia Davis**
+- Email: patricia.davis@company.com
+- Reports to: VP of Sales
+- Region: East Coast
+- Team Size: 8 reps
+
+**SMB Sales Manager - Robert Garcia**
+- Email: robert.garcia@company.com
+- Reports to: VP of Sales
+- Region: West Coast  
+- Team Size: 12 reps
+
+## Marketing Team
+
+**VP of Marketing - Linda Thompson**
+- Email: linda.thompson@company.com
+- Phone: ext. 6000
+- Reports to: CEO
+- Team Size: 15 people
+
+**Content Marketing Manager - Ashley Robinson**
+- Email: ashley.robinson@company.com
+- Reports to: VP of Marketing
+- Focus: Blog, SEO, Content Strategy
+
+**Product Marketing Manager - Brandon Lee**
+- Email: brandon.lee@company.com
+- Reports to: VP of Marketing
+- Focus: Product Launches, Positioning
+
+**Social Media Manager - Taylor Johnson**
+- Email: taylor.johnson@company.com
+- Reports to: VP of Marketing
+- Focus: Social Strategy, Community
+
+## Customer Success Team
+
+**VP of Customer Success - Margaret Wilson**
+- Email: margaret.wilson@company.com
+- Phone: ext. 7000
+- Reports to: CEO
+- Team Size: 20 people
+
+**Customer Success Manager - Rebecca Martinez**
+- Email: rebecca.martinez@company.com
+- Reports to: VP of Customer Success
+- Focus: Enterprise Accounts
+
+**Customer Support Lead - Anthony Chen**
+- Email: anthony.chen@company.com
+- Reports to: VP of Customer Success
+- Focus: Support Operations
+- Team Size: 12 support reps
+
+## HR Team
+
+**VP of HR - Susan Williams**
+- Team Size: 8 people
+
+**HR Manager - Christine Lee**
+- Email: christine.lee@company.com
+- Reports to: VP of HR
+- Focus: Recruiting, Benefits
+
+**Recruiting Lead - Daniel Foster**
+- Email: daniel.foster@company.com
+- Reports to: HR Manager
+- Focus: Engineering Hiring
+
+**HR Coordinator - Maria Garcia**
+- Email: maria.garcia@company.com
+- Reports to: HR Manager
+- Focus: Onboarding, Events
+
+## Finance Team
+
+**CFO - Jennifer Lee**
+- Team Size: 6 people
+
+**Controller - Richard Brown**
+- Email: richard.brown@company.com
+- Reports to: CFO
+- Focus: Financial Reporting
+
+**Finance Manager - Angela Kim**
+- Email: angela.kim@company.com
+- Reports to: CFO
+- Focus: FP&A, Budgeting
+
+## IT Support Team
+
+**IT Director - Sarah Chen**
+- Email: sarah.chen@company.com
+- Phone: ext. 4000
+- Reports to: CTO
+- Team Size: 5 people
+
+**Senior IT Manager - Mike Rodriguez**
+- Email: mike.rodriguez@company.com
+- Reports to: IT Director
+- Focus: IT Infrastructure
+
+**IT Support Specialist - Jennifer Park**
+- Email: jennifer.park@company.com
+- Reports to: IT Director
+- Focus: Employee Support
+
+## Office Locations
+
+### New York Office (Headquarters)
+123 Tech Avenue, New York, NY 10001
+- Teams: Executive, Sales, Marketing, Finance, HR
+- Office Manager: Linda Martinez (linda.martinez@company.com)
+
+### San Francisco Office
+456 Innovation Street, San Francisco, CA 94105
+- Teams: Engineering, Product, Design, Data
+- Office Manager: Karen Thompson (karen.thompson@company.com)
+
+### Remote Employees
+- Distributed across US and Canada
+- Slack: #remote-team
+
+## Important Contacts
+
+**General Inquiries**: info@company.com
+**IT Support**: it-support@company.com (ext. 4000)
+**HR**: hr@company.com (ext. 6000)
+**Recruiting**: recruiting@company.com
+**Finance/Payroll**: payroll@company.com
+**Office Management**: facilities@company.com
+
+*Last updated: February 2026*

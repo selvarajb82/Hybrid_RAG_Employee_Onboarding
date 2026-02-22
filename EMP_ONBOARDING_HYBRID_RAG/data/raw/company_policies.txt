@@ -1,0 +1,273 @@
+# Company Policies and Procedures
+
+## Code of Conduct
+
+### Our Values
+- **Integrity**: Be honest and transparent in all interactions
+- **Respect**: Treat everyone with dignity and respect
+- **Excellence**: Strive for quality in everything we do
+- **Collaboration**: Work together to achieve common goals
+- **Innovation**: Embrace change and continuous improvement
+
+### Expected Behavior
+- Communicate professionally and respectfully
+- Arrive on time for meetings and commitments
+- Respect confidential information
+- Report concerns to management or HR
+- Follow all safety procedures
+
+### Prohibited Behavior
+- Harassment or discrimination of any kind
+- Violence or threats of violence
+- Theft or dishonesty
+- Substance abuse on company property
+- Conflicts of interest without disclosure
+
+## Anti-Harassment Policy
+
+We are committed to providing a workplace free from harassment and discrimination.
+
+### Definition of Harassment
+Harassment includes unwelcome conduct based on:
+- Race, color, religion, sex
+- National origin, age, disability
+- Sexual orientation, gender identity
+- Veteran status
+- Any other protected characteristic
+
+### Reporting Process
+1. Report to your manager or HR immediately
+2. Investigation will be conducted promptly
+3. Confidentiality maintained to extent possible
+4. No retaliation for good faith reports
+5. Violations result in disciplinary action up to termination
+
+Contact HR: hr@company.com or ext. 6000
+
+## Work Hours and Attendance
+
+### Standard Hours
+- Full-time: 40 hours per week
+- Core hours: 10:00 AM - 3:00 PM (all must be online)
+- Flexible start: 7:00 AM - 10:00 AM
+- Flexible end: 3:00 PM - 7:00 PM
+
+### Remote Work Policy
+- Hybrid schedule: 2 days in office, 3 days remote
+- Office days: Tuesday and Thursday
+- Remote work from approved location only
+- Must maintain productivity and availability
+- Equipment provided for home office
+
+### Attendance
+- Notify manager if late or absent
+- Use Slack for quick updates
+- Log time off in HR system
+- Excessive absences may result in disciplinary action
+
+### Overtime
+- Non-exempt employees: Overtime approved in advance
+- Rate: 1.5x regular hourly rate for hours over 40
+- Exempt employees: No overtime pay
+
+## Time Off Policies
+
+### Requesting Time Off
+1. Submit request in HR system
+2. Get manager approval
+3. At least 2 weeks notice for planned vacation
+4. Blackout dates: End of quarter (March, June, September, December)
+
+### Sick Leave Usage
+- Use for personal illness or injury
+- Use for family member care
+- Doctor's note required for 3+ consecutive days
+- Cannot be used for vacation
+
+### Emergency Leave
+- Up to 3 days for emergency situations
+- Bereavement leave: Up to 5 days for immediate family
+- Jury duty: Fully paid, provide documentation
+
+## Performance Management
+
+### Performance Reviews
+- Annual review in January
+- Mid-year check-in in July
+- Manager provides written feedback
+- Employee provides self-assessment
+- Discuss goals and development
+
+### Performance Improvement Plans (PIP)
+- 90-day structured improvement plan
+- Clear objectives and timeline
+- Regular check-ins with manager
+- Support and resources provided
+- Successful completion or termination
+
+### Promotions
+- Based on performance and business needs
+- Discussed during annual review
+- Consider: Skills, impact, leadership, tenure
+- Typically require 18+ months in role
+
+## Expense Policy
+
+### Reimbursable Expenses
+- Business travel (airfare, hotel, meals)
+- Client entertainment
+- Professional development
+- Required equipment or supplies
+- Mileage for business use of personal vehicle
+
+### Non-Reimbursable Expenses
+- Personal meals
+- Alcoholic beverages (unless client entertainment)
+- Personal entertainment
+- Fines or penalties
+- Commuting costs
+
+### Submission Process
+1. Submit expenses within 30 days
+2. Include itemized receipts
+3. Provide business justification
+4. Manager approval required for $500+
+5. Reimbursement within 2 weeks
+
+### Travel Policy
+- Book at least 2 weeks in advance
+- Use company travel portal
+- Economy class for flights under 6 hours
+- Hotel: Up to $200/night in major cities
+- Rental car: Economy or mid-size
+- Uber/Lyft acceptable for local transport
+
+## Information Security
+
+### Data Classification
+- **Public**: Can be shared externally
+- **Internal**: Company use only
+- **Confidential**: Restricted access
+- **Highly Confidential**: Encrypted, limited access
+
+### Acceptable Use
+- Company equipment for business purposes
+- Minimal personal use acceptable
+- No illegal or unethical activities
+- No downloading unauthorized software
+- Report security incidents immediately
+
+### Password Policy
+- Minimum 12 characters
+- Mix of letters, numbers, symbols
+- Change every 90 days
+- No password reuse
+- Use password manager (1Password provided)
+- MFA required for all systems
+
+### Device Security
+- Keep software updated
+- Encrypt hard drives
+- Lock screen when away
+- Report lost/stolen devices immediately
+- No saving passwords in browser
+
+### Confidential Information
+- Don't discuss in public places
+- Shred confidential documents
+- Lock physical documents
+- Use secure file sharing only
+- Sign NDA when required
+
+## Social Media Policy
+
+### Personal Social Media
+- You may identify as employee
+- Clearly state views are your own
+- Don't share confidential information
+- Don't speak on behalf of company
+- Be respectful and professional
+
+### Company Social Media
+- Authorized users only
+- Follow brand guidelines
+- Don't respond to legal matters
+- Escalate complaints to marketing
+- Review posts before publishing
+
+## Workplace Safety
+
+### Emergency Procedures
+- Fire alarm: Evacuate via nearest exit
+- Meeting point: Parking lot, south side
+- Don't use elevators during fire
+- Medical emergency: Call 911, then security
+- Active threat: Run, hide, fight
+
+### Reporting Safety Concerns
+- Report hazards to facilities
+- Report injuries to HR
+- First aid kits on each floor
+- AEDs located in main lobby and cafeteria
+
+### Ergonomics
+- Adjust desk and chair for comfort
+- Take breaks every hour
+- Request ergonomic assessment
+- Standing desk option available
+
+## Dress Code
+
+### Business Casual
+- Collared shirts, blouses
+- Slacks, khakis, or professional skirts
+- Closed-toe shoes
+- No jeans (except casual Friday)
+- Clean and professional appearance
+
+### Casual Friday
+- Jeans acceptable (no rips or tears)
+- Sneakers acceptable
+- Company t-shirt acceptable
+- Still professional appearance
+
+### Client Meetings
+- Business professional attire
+- Suits or blazers
+- Professional shoes
+- Conservative colors
+
+## Termination and Exit Process
+
+### Resignation
+- Provide 2 weeks notice
+- Submit written resignation to manager
+- Return all company property
+- Complete exit interview
+- Final paycheck includes unused vacation
+
+### Involuntary Termination
+- May be immediate or with notice
+- Severance based on tenure and role
+- COBRA benefits information provided
+- Unused vacation paid out
+- Return all company property
+
+### Exit Checklist
+- [ ] Return laptop and equipment
+- [ ] Return access badges
+- [ ] Return company credit card
+- [ ] Delete company data from personal devices
+- [ ] Complete exit interview
+- [ ] Final expense report
+- [ ] Update forwarding address
+
+## Questions?
+
+For policy questions, contact:
+- HR: hr@company.com or ext. 6000
+- Legal: legal@company.com
+- IT Security: security@company.com
+- Facilities: facilities@company.com
+
+*Last updated: February 2026*

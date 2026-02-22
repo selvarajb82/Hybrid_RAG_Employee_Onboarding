@@ -1,0 +1,472 @@
+# IT Setup Guide for New Employees
+
+## Welcome to IT Onboarding!
+
+This guide will help you get all your technology accounts and equipment set up.
+
+## Contact Information
+
+**IT Support Team**
+- Email: it-support@company.com
+- Phone: ext. 4000
+- Slack: #it-helpdesk
+- Service Desk: https://helpdesk.company.com
+
+**IT Support Hours:**
+- Monday-Friday: 8:00 AM - 6:00 PM EST
+- Emergency Support: 24/7 (call main number)
+
+**Key IT Personnel:**
+- Sarah Chen - IT Director - sarah.chen@company.com
+- Mike Rodriguez - Senior IT Manager - mike.rodriguez@company.com
+- Lisa Park - Security Lead - lisa.park@company.com
+- James Wilson - DevOps Manager - james.wilson@company.com
+
+## Hardware Setup
+
+### Laptop Selection
+
+Choose your laptop on Day 1:
+
+**Option 1: MacBook Pro 14"**
+- Processor: M3 Pro
+- RAM: 18GB
+- Storage: 512GB SSD
+- Best for: Development, Design, General Use
+- Who uses it: Engineering Team, Product Team, Design Team
+
+**Option 2: MacBook Pro 16"**
+- Processor: M3 Max  
+- RAM: 36GB
+- Storage: 1TB SSD
+- Best for: Heavy Development, Video Editing
+- Who uses it: Senior Engineers, Data Scientists
+
+**Option 3: Dell XPS 15**
+- Processor: Intel i7-13700H
+- RAM: 32GB
+- Storage: 1TB SSD
+- Best for: Windows-based Development
+- Who uses it: Backend Engineers, QA Team
+
+**Option 4: Lenovo ThinkPad X1 Carbon**
+- Processor: Intel i7-1365U
+- RAM: 16GB
+- Storage: 512GB SSD
+- Best for: Business Use, Travel
+- Who uses it: Sales Team, Marketing Team
+
+### Accessories Included
+
+Everyone receives:
+- External monitor (Dell 27" 4K or LG UltraFine 27")
+- Wireless keyboard and mouse
+- USB-C dock/hub
+- Laptop stand
+- Webcam (Logitech C920 or better)
+- Headset with microphone (Jabra Evolve2 65)
+
+### Home Office Stipend
+
+- One-time budget: $1,000
+- Use for: Desk, chair, lighting, etc.
+- Submit receipts to HR within 60 days
+- Order through approved vendors or get reimbursed
+
+## Software and Accounts
+
+### Required Accounts (Set up on Day 1)
+
+**Email and Calendar**
+- Platform: Google Workspace
+- Email: firstname.lastname@company.com
+- Access Gmail, Calendar, Drive, Meet
+- IT will create your account before start date
+
+**Single Sign-On (SSO)**
+- Platform: Okta
+- Login: https://company.okta.com
+- Use for accessing all company applications
+- Enable MFA (required)
+
+**Communication Tools**
+
+**Slack** (Primary Communication)
+- Workspace: company-team.slack.com
+- Join channels:
+  - #general - Company announcements
+  - #random - Casual chat
+  - #engineering - Engineering team (if applicable)
+  - #your-team - Your department channel
+- Download: Desktop and mobile apps
+
+**Zoom** (Video Conferencing)
+- Login with SSO
+- Install desktop client
+- Test camera and microphone
+- Virtual backgrounds available in IT shared drive
+
+**Microsoft Teams** (Client Communication)
+- Used only for external client meetings
+- Login with SSO
+- Install desktop client
+
+### Development Tools (Engineering Team)
+
+**GitHub**
+- Organization: github.com/company-eng
+- Request access: Email james.wilson@company.com
+- Add SSH key to your GitHub account
+- Join relevant repositories
+
+**JIRA** (Project Management)
+- URL: company.atlassian.net
+- Login with SSO
+- Your manager will add you to appropriate projects
+- Install Jira mobile app
+
+**Confluence** (Documentation)
+- URL: company.atlassian.net/wiki
+- Login with SSO
+- Bookmark: Engineering Wiki space
+- Review onboarding documentation
+
+**AWS Console** (Cloud Infrastructure)
+- Request access: Email devops@company.com
+- Access via AWS SSO
+- Default region: us-east-1
+- Start with read-only access
+
+**Docker Hub**
+- Organization: company-docker
+- Request access from James Wilson
+- Use for pulling internal images
+
+**CircleCI** (CI/CD)
+- URL: circleci.com/gh/company-eng
+- Login with GitHub
+- View build pipelines
+- Your repos auto-added
+
+### Security Tools
+
+**1Password** (Password Manager)
+- Team account provided
+- Vault: company-passwords
+- Download: Desktop and browser extensions
+- Store all work passwords here
+- Never reuse passwords
+
+**Duo Security** (MFA)
+- Required for all accounts
+- Install Duo Mobile app
+- Enroll on first login
+- Backup codes stored in 1Password
+
+**YubiKey** (Hardware Security Key)
+- Issued to Engineering and Finance teams
+- Pick up from IT on Day 1
+- Use for critical systems (AWS, GitHub, etc.)
+- Backup key stored in office safe
+
+### Productivity Tools
+
+**Google Drive**
+- Unlimited storage
+- Shared drives:
+  - Company-wide documents
+  - Your department drive
+  - Project-specific drives
+- Install Drive for Desktop
+
+**Notion** (Knowledge Base)
+- Workspace: company.notion.so
+- Login with SSO
+- Browse: Company Handbook, Processes
+- Create personal workspace
+
+**Figma** (Design Collaboration)
+- Organization: company-design
+- Login with SSO
+- View designs even if not a designer
+- Comment and provide feedback
+
+**Loom** (Video Messages)
+- Login with SSO
+- Record screen and camera
+- Share async updates
+- Chrome extension recommended
+
+## Security Requirements
+
+### Password Policy
+- Minimum 14 characters
+- Mix of uppercase, lowercase, numbers, symbols
+- No dictionary words
+- Change every 90 days
+- Use 1Password generator
+
+### Multi-Factor Authentication (MFA)
+- Required on ALL accounts
+- Use Duo Mobile or YubiKey
+- Backup codes in 1Password
+- Never share MFA codes
+
+### Laptop Security
+
+**Encryption**
+- FileVault (Mac) or BitLocker (Windows)
+- Enabled by IT before delivery
+- Recovery key stored securely
+
+**Screen Lock**
+- Auto-lock after 5 minutes
+- Require password on wake
+- Use strong password (not fingerprint only)
+
+**VPN**
+- Required when working remotely
+- Client: Cisco AnyConnect
+- Server: vpn.company.com
+- Connect before accessing internal systems
+
+**Antivirus**
+- CrowdStrike Falcon installed
+- DO NOT disable or uninstall
+- Reports to IT security team
+- Runs automatic scans
+
+### Data Handling
+
+**Confidential Data**
+- Never store on personal devices
+- Never send via personal email
+- Use company-approved sharing methods only
+- Encrypt sensitive files
+
+**Acceptable Use**
+- Company devices for work purposes
+- Minimal personal use acceptable
+- No illegal activities
+- No downloading unauthorized software
+
+## Network Access
+
+### Office WiFi
+- Network: Company-Secure
+- Password: Provided on Day 1 or in Slack #general pinned
+- Guest network: Company-Guest (for personal devices)
+
+### VPN Setup
+1. Install Cisco AnyConnect
+2. Server: vpn.company.com
+3. Login with SSO credentials
+4. Connect before accessing:
+   - AWS Console
+   - Internal tools
+   - Database systems
+   - Admin panels
+
+### Remote Access
+- VPN required for all internal resources
+- Use company laptop only
+- Report any access issues to IT immediately
+- Never share VPN credentials
+
+## Software Installation
+
+### Pre-Installed Software
+All laptops come with:
+- Operating System (macOS or Windows 11)
+- Google Chrome
+- Slack
+- Zoom
+- 1Password
+- Cisco AnyConnect
+- CrowdStrike Falcon
+- Microsoft Office 365
+
+### Requesting Additional Software
+
+**Option 1: Self-Service (Mac only)**
+- Open Company Self-Service app
+- Browse approved software
+- Install with one click
+
+**Option 2: IT Ticket**
+- Open ticket at helpdesk.company.com
+- Request specific software
+- Provide business justification
+- IT reviews and installs
+
+**Pre-Approved Software** (No ticket needed):
+- VS Code
+- IntelliJ IDEA
+- Docker Desktop
+- Postman
+- Slack
+- Zoom
+- 1Password
+- Any browser (Chrome, Firefox, Safari, Edge)
+
+**Requires Approval:**
+- Database clients
+- FTP clients
+- Screen recording software
+- VMs and emulators
+- Custom development tools
+
+### Software Licenses
+
+We provide licenses for:
+- JetBrains All Products Pack
+- Microsoft Office 365
+- Adobe Creative Cloud (Design team)
+- Sketch (Design team)
+- Tableau (Data team)
+- Postman Team
+- GitHub Enterprise
+
+Request license keys from IT or your manager.
+
+## Troubleshooting Common Issues
+
+### Can't Login to Okta
+- Verify username (firstname.lastname@company.com)
+- Check Caps Lock
+- Use Forgot Password if needed
+- Contact IT if account locked
+
+### VPN Won't Connect
+- Check internet connection
+- Verify VPN server: vpn.company.com
+- Restart Cisco AnyConnect
+- Try different network
+- Contact IT if persists
+
+### Slack Not Receiving Messages
+- Check notification settings
+- Verify internet connection
+- Restart Slack
+- Check Do Not Disturb status
+- Update to latest version
+
+### Email Not Syncing
+- Check internet connection
+- Verify storage not full
+- Sign out and sign back in
+- Clear cache
+- Contact IT
+
+### Laptop Performance Issues
+- Restart laptop
+- Close unused applications
+- Check available storage
+- Run software updates
+- Contact IT if no improvement
+
+## IT Ticket System
+
+### When to Open a Ticket
+- Software not working
+- Hardware issues
+- Access requests
+- Password resets
+- New software installations
+
+### How to Open a Ticket
+
+**Method 1: Web Portal**
+- Visit: helpdesk.company.com
+- Click "New Ticket"
+- Select category
+- Describe issue
+- Attach screenshots if helpful
+
+**Method 2: Email**
+- Email: it-support@company.com
+- Subject: Brief description
+- Include details and error messages
+
+**Method 3: Slack**
+- Post in #it-helpdesk
+- For urgent issues only
+- Include @it-support
+
+### Priority Levels
+
+**Critical** (Response: 1 hour)
+- System completely down
+- Security incident
+- Data loss
+- Cannot access email
+
+**High** (Response: 4 hours)
+- Major functionality broken
+- Multiple users affected
+- Blocking work
+
+**Medium** (Response: 1 day)
+- Partial functionality issue
+- Single user affected
+- Workaround available
+
+**Low** (Response: 3 days)
+- Enhancement request
+- Minor inconvenience
+- Information question
+
+## First Week Checklist
+
+### Day 1
+- [ ] Receive laptop and accessories
+- [ ] Set up email account
+- [ ] Enable MFA on all accounts
+- [ ] Install Slack, Zoom, 1Password
+- [ ] Join required Slack channels
+- [ ] Connect to office WiFi or VPN
+- [ ] Meet with IT for laptop setup review
+
+### Day 2
+- [ ] Access GitHub (if Engineering)
+- [ ] Set up JIRA and Confluence
+- [ ] Configure 1Password vault
+- [ ] Test all communication tools
+- [ ] Bookmark important resources
+
+### Day 3
+- [ ] Request any additional software
+- [ ] Set up development environment (if Engineering)
+- [ ] Join team-specific tools
+- [ ] Test VPN from home
+
+### Day 4
+- [ ] Review security policies
+- [ ] Complete cybersecurity training
+- [ ] Set up calendar and email signature
+- [ ] Test screen sharing and video
+
+### Day 5
+- [ ] Confirm all systems working
+- [ ] Report any outstanding issues
+- [ ] Set up home office ergonomics
+- [ ] Schedule 1:1 with IT manager (if needed)
+
+## Additional Resources
+
+**IT Knowledge Base**: https://kb.company.com
+**Video Tutorials**: https://training.company.com/it
+**IT Slack Channels**:
+- #it-helpdesk - Support requests
+- #it-announcements - System updates
+- #it-security - Security tips
+
+**Emergency Contacts**:
+- IT Emergency Line: 1-800-XXX-XXXX
+- Security Team: security@company.com
+- After Hours Support: Use IT Emergency Line
+
+Welcome to the team! If you have any questions, we're here to help.
+
+**IT Support Team**
+*Last updated: February 2026*

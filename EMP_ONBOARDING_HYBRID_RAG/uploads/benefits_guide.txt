@@ -1,0 +1,129 @@
+# Employee Benefits Guide
+
+Welcome to the company! This guide provides an overview of the comprehensive benefits package available to all full-time employees.
+
+## Health Insurance
+
+### Medical Coverage
+We offer three health insurance plans through Blue Cross Blue Shield:
+
+1. **PPO Plan** - Most flexible option
+   - Premium: $150/month (company pays 80%)
+   - Deductible: $1,000 individual / $2,000 family
+   - Out-of-pocket max: $3,000 individual / $6,000 family
+   - Coverage: 80/20 after deductible
+
+2. **HMO Plan** - Lower cost option
+   - Premium: $75/month (company pays 80%)
+   - Deductible: $500 individual / $1,000 family
+   - Out-of-pocket max: $2,000 individual / $4,000 family
+   - Coverage: 90/10 after deductible
+
+3. **High Deductible Health Plan (HDHP)** - HSA eligible
+   - Premium: $50/month (company pays 80%)
+   - Deductible: $2,000 individual / $4,000 family
+   - Company HSA contribution: $1,000/year
+   - Out-of-pocket max: $4,000 individual / $8,000 family
+
+### Dental Insurance
+- Premium: $25/month (company pays 75%)
+- Coverage: Preventive 100%, Basic 80%, Major 50%
+- Annual maximum: $2,000
+- Provider: Delta Dental
+
+### Vision Insurance
+- Premium: $10/month (company pays 75%)
+- Annual eye exam: Covered 100%
+- Frames/Lenses: $200 allowance every 2 years
+- Provider: VSP
+
+## Retirement Benefits
+
+### 401(k) Plan
+- Immediate eligibility
+- Company match: 100% of first 3%, then 50% of next 2%
+- Maximum match: 4% of salary
+- Vesting: Immediate
+- Provider: Fidelity Investments
+
+### Roth 401(k) Option
+Available with same matching structure
+
+## Paid Time Off
+
+### Vacation Days
+- Years 0-2: 15 days per year
+- Years 3-5: 20 days per year
+- Years 6+: 25 days per year
+- Accrued monthly
+- Rollover: Up to 5 days per year
+
+### Sick Leave
+- 10 days per year
+- Accrued monthly
+- Can be used for personal or family illness
+
+### Holidays
+- 10 paid holidays per year including:
+  - New Year's Day
+  - Martin Luther King Jr. Day
+  - Presidents' Day
+  - Memorial Day
+  - Independence Day
+  - Labor Day
+  - Thanksgiving (2 days)
+  - Christmas Eve
+  - Christmas Day
+
+### Parental Leave
+- Primary caregiver: 16 weeks paid
+- Secondary caregiver: 6 weeks paid
+- Applies to birth, adoption, or foster placement
+
+## Additional Benefits
+
+### Life Insurance
+- Company-paid: 1x annual salary
+- Optional supplemental: Up to 5x salary at employee cost
+
+### Disability Insurance
+- Short-term: 60% of salary for up to 90 days
+- Long-term: 60% of salary after 90 days
+- Both company-paid
+
+### Flexible Spending Accounts (FSA)
+- Healthcare FSA: Up to $3,050/year
+- Dependent Care FSA: Up to $5,000/year
+- Use-it-or-lose-it with $610 rollover option
+
+### Wellness Programs
+- Gym membership reimbursement: $50/month
+- Annual wellness screening: Free
+- Mental health resources: Free Employee Assistance Program (EAP)
+- Standing desk reimbursement: Up to $500
+
+### Professional Development
+- Annual learning budget: $2,000
+- Conference attendance: Up to $3,000/year
+- Certification reimbursement: 100%
+
+### Commuter Benefits
+- Pre-tax parking: Up to $300/month
+- Pre-tax transit: Up to $300/month
+
+### Technology Stipend
+- Choose your equipment on day one
+- MacBook Pro or equivalent PC
+- Monitor, keyboard, mouse included
+- $1,000 home office setup budget
+
+## Enrollment
+
+Benefits enrollment occurs:
+- During onboarding (first 30 days)
+- Annual open enrollment (November)
+- Qualifying life events (marriage, birth, etc.)
+
+Contact HR at benefits@company.com or ext. 5000 for questions.
+
+*Last updated: February 2026*

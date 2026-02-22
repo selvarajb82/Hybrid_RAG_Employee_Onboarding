@@ -1,0 +1,292 @@
+# Engineering Team Onboarding Guide
+
+Welcome to the Engineering Team! This guide will help you get set up with our tools, processes, and best practices.
+
+## Development Environment Setup
+
+### Required Tools
+
+#### Version Control
+- **GitHub**: All code repositories
+  - Organization: company-eng
+  - Request access: dev-ops@company.com
+  - 2FA required
+  - SSH key setup required
+
+#### IDE and Editors
+Choose your preferred IDE:
+- **VS Code** (recommended for web development)
+  - Extensions: ESLint, Prettier, GitLens
+  - Settings sync enabled
+- **IntelliJ IDEA** (recommended for backend)
+  - License provided by company
+  - Plugins: SonarLint, Rainbow Brackets
+- **PyCharm** (for Python development)
+  - Professional license included
+
+#### Communication Tools
+- **Slack**: Primary communication platform
+  - Channels: #engineering, #dev-random, #incidents
+  - Install desktop and mobile apps
+  - Enable notifications for mentions
+  
+- **Zoom**: Video conferencing
+  - Install desktop client
+  - Test audio/video before first meeting
+
+#### Project Management
+- **Jira**: Sprint planning and issue tracking
+  - Board: Engineering Kanban
+  - Login with SSO
+  - Configure notifications
+
+- **Confluence**: Documentation
+  - Space: Engineering Wiki
+  - Start with "New Engineer Checklist"
+
+### Tech Stack
+
+#### Frontend
+- **React 18.x**: UI framework
+- **TypeScript**: Strongly typed JavaScript
+- **Next.js 14**: React framework
+- **Tailwind CSS**: Styling
+- **Redux Toolkit**: State management
+- **React Query**: Server state management
+
+#### Backend
+- **Node.js 20.x**: Runtime environment
+- **Express.js**: Web framework
+- **Python 3.11**: Data processing and ML
+- **FastAPI**: Python web framework
+- **GraphQL**: API layer
+- **REST**: Legacy APIs
+
+#### Databases
+- **PostgreSQL 15**: Primary database
+  - Connection details in 1Password
+  - Use Postico or DBeaver for GUI
+  
+- **MongoDB**: Document store
+  - Used for analytics and logs
+  
+- **Redis**: Caching and sessions
+  - ElastiCache in production
+
+#### DevOps and Infrastructure
+- **Docker**: Containerization
+  - Install Docker Desktop
+  - All services run in containers locally
+  
+- **Kubernetes**: Container orchestration
+  - Production clusters on AWS EKS
+  - Development: minikube
+  
+- **AWS**: Cloud infrastructure
+  - Services: EC2, S3, RDS, Lambda
+  - Access via AWS SSO
+  
+- **Terraform**: Infrastructure as Code
+  - All infrastructure defined in code
+  - Repo: infrastructure-terraform
+
+#### CI/CD
+- **GitHub Actions**: CI/CD pipeline
+  - Automated testing on PR
+  - Staging deployment on merge to main
+  - Production deployment via release tags
+  
+- **Jenkins**: Legacy pipelines
+  - Being migrated to GitHub Actions
+
+#### Monitoring and Logging
+- **Datadog**: Application monitoring
+  - Dashboards for each service
+  - Alert notifications in #incidents
+  
+- **Sentry**: Error tracking
+  - Automatic error reporting
+  - Integrated in all applications
+  
+- **CloudWatch**: AWS service monitoring
+- **Grafana**: Metrics visualization
+
+### Development Workflow
+
+#### 1. Local Development Setup
+```bash
+# Clone repositories
+git clone git@github.com:company-eng/frontend.git
+git clone git@github.com:company-eng/backend.git
+git clone git@github.com:company-eng/infrastructure.git
+
+# Install dependencies
+cd frontend && npm install
+cd ../backend && npm install
+
+# Setup environment variables
+cp .env.example .env.local
+# Fill in variables from 1Password
+
+# Start local development
+docker-compose up -d  # Start services
+npm run dev          # Start application
+```
+
+#### 2. Branching Strategy
+- **main**: Production code
+- **develop**: Integration branch
+- **feature/**: New features (feature/user-auth)
+- **bugfix/**: Bug fixes (bugfix/login-error)
+- **hotfix/**: Production fixes (hotfix/critical-bug)
+
+#### 3. Pull Request Process
+1. Create feature branch from develop
+2. Commit changes with descriptive messages
+3. Open PR to develop
+4. Request review from 2 team members
+5. Address review comments
+6. Ensure CI passes (tests, linting, build)
+7. Squash and merge after approval
+
+#### 4. Code Review Guidelines
+- Review within 24 hours
+- Focus on logic, security, performance
+- Suggest improvements, not just criticism
+- Approve if no blocking issues
+- Use GitHub suggestions for small changes
+
+### Testing Standards
+
+#### Unit Tests
+- **Jest**: JavaScript testing framework
+- **pytest**: Python testing framework
+- Minimum 80% code coverage
+- Tests must pass before merge
+
+#### Integration Tests
+- Test API endpoints
+- Test database operations
+- Run in CI pipeline
+
+#### E2E Tests
+- **Playwright**: End-to-end testing
+- Critical user flows
+- Run nightly and before releases
+
+### Security Practices
+
+#### Secrets Management
+- **1Password**: Team passwords and secrets
+  - Vault: Engineering
+  - Never commit secrets to Git
+  
+- **AWS Secrets Manager**: Production secrets
+- **Environment variables**: Local development
+
+#### Code Security
+- **SonarQube**: Static code analysis
+- **Dependabot**: Dependency updates
+- **npm audit**: Regular security audits
+- **Snyk**: Vulnerability scanning
+
+#### Access Control
+- Principle of least privilege
+- MFA required for all accounts
+- Review access quarterly
+- Revoke access on departure
+
+### Team Practices
+
+#### Daily Standup
+- Time: 10:00 AM EST
+- Location: Zoom (link in calendar)
+- Format: What did you do? What will you do? Any blockers?
+- Duration: 15 minutes max
+
+#### Sprint Planning
+- Every 2 weeks (Monday)
+- Duration: 2 hours
+- Review backlog and assign stories
+- Set sprint goals
+
+#### Retrospectives
+- End of each sprint (Friday)
+- Duration: 1 hour
+- Discuss what went well, what didn't
+- Action items for improvement
+
+#### Code Freeze
+- Last week before major release
+- Only critical bug fixes
+- All features must be complete
+
+### On-Call Rotation
+
+#### Schedule
+- 1-week rotations
+- Primary and secondary on-call
+- Schedule in PagerDuty
+
+#### Responsibilities
+- Respond to incidents within 15 minutes
+- Coordinate incident response
+- Update status page
+- Write post-mortem
+
+#### Escalation
+1. Primary on-call engineer
+2. Secondary on-call engineer
+3. Engineering manager
+4. VP of Engineering
+
+### Resources
+
+#### Documentation
+- Engineering Wiki: https://wiki.company.com/engineering
+- API Documentation: https://api-docs.company.com
+- Architecture Diagrams: Confluence > Architecture
+
+#### Training
+- New Engineer Bootcamp: First week
+- Architecture Deep Dive: Second week
+- Security Training: Monthly
+- AWS Training: cloud.aws.com
+
+#### Support Channels
+- **#engineering-help**: General questions
+- **#dev-ops**: Infrastructure questions
+- **#security**: Security concerns
+- **engineering-manager@company.com**: Direct questions
+
+### First Week Checklist
+
+- [ ] Complete IT setup (laptop, accounts)
+- [ ] Join Slack channels
+- [ ] Set up development environment
+- [ ] Clone main repositories
+- [ ] Run applications locally
+- [ ] Complete security training
+- [ ] Meet your team
+- [ ] Review architecture documentation
+- [ ] Fix your first bug
+- [ ] Deploy to staging
+
+### Performance Expectations
+
+#### First 30 Days
+- Complete onboarding checklist
+- Make first code contribution
+- Understand system architecture
+- Complete all training modules
+
+#### First 90 Days
+- Work independently on features
+- Participate in code reviews
+- Contribute to documentation
+- Mentor new engineers
+
+Welcome to the team! We're excited to have you here.
+
+*Engineering Team*
+*Last updated: February 2026*
